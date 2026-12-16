@@ -3080,7 +3080,7 @@ Mangosbot_EventFrame:SetScript("OnEvent", function(self)
         end
     end
 
-    if (event == "CHAT_MSG_WHISPER" or event == "CHAT_MSG_ADDON") then
+    if (event == "CHAT_MSG_WHISPER" or (event == "CHAT_MSG_ADDON" and arg1 == "BOT")) then
         --print(event.." 1 "..arg1.." 2 "..arg2.." 3 "..arg3.." 4 "..arg4)
         local message = arg1
         local sender = arg2
